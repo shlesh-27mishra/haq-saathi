@@ -1,0 +1,293 @@
+
+header {
+  background: #123e32;
+  color: white;
+  padding: 22px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  border-bottom: 4px solid #f59e0b;
+}
+
+header h1 {
+  font-size: 28px;
+}
+
+header p {
+  color: #c4e3d5;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+.header-tag {
+  font-size: 13px;
+}
+
+main {
+  max-width: 1050px;
+  margin: auto;
+  padding: 25px;
+}
+
+.hero {
+  background: linear-gradient(120deg, #fff3dc, #dff2e6);
+  border-radius: 22px;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.tag {
+  color: #15803d;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.hero h2 {
+  font-size: clamp(28px, 5vw, 44px);
+  margin: 18px 0;
+}
+
+.hero p {
+  color: #52665c;
+  line-height: 1.7;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.features div {
+  background: white;
+  border: 1px solid #dce7df;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.panel, .ai-panel {
+  background: white;
+  border: 1px solid #dce7df;
+  border-radius: 18px;
+  padding: 28px;
+  margin: 25px 0;
+  box-shadow: 0 5px 20px #00000006;
+}
+
+.panel p, .ai-panel p {
+  color: #64748b;
+  margin: 10px 0 20px;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+input, select {
+  padding: 13px;
+  border: 1px solid #cbd5d1;
+  border-radius: 9px;
+  background: #fafcfb;
+  color: #123e32;
+  width: 100%;
+}
+
+input:focus, select:focus {
+  outline: 2px solid #86bca1;
+}
+
+.primary {
+  grid-column: 1 / -1;
+  background: #15803d;
+  color: white;
+  padding: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.primary:hover {
+  background: #166534;
+}
+
+.results {
+  margin: 30px 0;
+}
+
+.notice {
+  color: #64748b;
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+.scheme {
+  background: white;
+  border: 1px solid #dce7df;
+  border-left: 5px solid #15803d;
+  padding: 25px;
+  border-radius: 12px;
+  margin: 15px 0;
+}
+
+.match {
+  background: #e6f4ea;
+  color: #166534;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.scheme h3 {
+  margin: 15px 0 10px;
+}
+
+.scheme p {
+  color: #52665c;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.scheme h4 {
+  margin-bottom: 8px;
+}
+
+a {
+  color: #15803d;
+  font-weight: 600;
+}
+
+.ai-panel {
+  text-align: center;
+  background: #edf6f0;
+}
+
+.ai-panel span {
+  font-size: 13px;
+  color: #64748b;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  border-bottom: 4px solid #15803d;
+  color: #64748b;
+  font-size: 13px;
+}
+
+footer p {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 650px) {
+  form, .features {
+    grid-template-columns: 1fr;
+  }
+
+  header {
+    flex-wrap: wrap;
+  }
+
+  main {
+    padding: 15px;
+  }
+
+  .panel {
+    padding: 20px;
+  }
+}
+.requirements {
+  background: #f1f7f3;
+  border-radius: 10px;
+  padding: 18px 18px 18px 35px;
+  margin: 12px 0 20px;
+  color: #345b46;
+}
+
+.requirements li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.ai-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.ai-button {
+  background: #123e32;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 13px 20px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.ai-button:hover {
+  background: #15803d;
+}
+
+.ai-button:disabled,
+.primary:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.ai-response {
+  background: #edf6f0;
+  border: 1px solid #c5dfce;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.ai-response h4 {
+  color: #123e32;
+  margin-bottom: 15px;
+}
+
+.ai-response p {
+  white-space: pre-wrap;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+.ai-response small {
+  color: #64748b;
+}
+
+.ai-error {
+  color: #b91c1c !important;
+  margin-top: 12px;
+}
+
+.requirements {
+  background: #f1f7f3;
+  border-radius: 10px;
+  padding: 18px 18px 18px 35px;
+  margin: 12px 0 20px;
+  color: #345b46;
+}
+
+.requirements li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}

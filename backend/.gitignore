@@ -1,0 +1,20 @@
+node_modules/
+.env
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Duplicate project files
+/App.jsx
+/App.css
+/server.js
