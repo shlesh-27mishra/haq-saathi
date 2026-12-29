@@ -9,7 +9,12 @@ const languages = { Marathi: 'mr-IN', Hindi: 'hi-IN', English: 'en-IN' }
 const occupations = ['Farmer', 'Student', 'Artisan', 'Daily wage worker', 'Unemployed', 'Retired', 'Other']
 const incomes = ['Below ₹1 lakh', '₹1–2.5 lakh', '₹2.5–5 lakh', 'Above ₹5 lakh']
 
-app.use(cors({ origin: 'http://localhost:5173' }))
+app.use(cors({
+  origin: [
+    'http://localhost:5173',
+    process.env.FRONTEND_URL
+  ].filter(Boolean)
+}))
 app.use(express.json({ limit: '50kb' }))
 const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: 5 * 1024 * 1024, files: 1, fields: 2 } })
 

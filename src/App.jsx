@@ -11,7 +11,7 @@ const schemes = [
 ]
 const occupations = ['Farmer', 'Student', 'Artisan', 'Daily wage worker', 'Unemployed', 'Retired', 'Other']
 const incomes = ['Below ₹1 lakh', '₹1–2.5 lakh', '₹2.5–5 lakh', 'Above ₹5 lakh']
-const API = 'http://localhost:5000/api'
+const API = 'https://haq-saathi-pbo7.onrender.com/api'
 async function request(path, body, isForm = false) {
   const response = await fetch(API + path, {
     method: 'POST',
